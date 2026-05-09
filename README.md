@@ -1,5 +1,3 @@
-AI-Applications-Portfolio-Kevin/
-│
 ├── README.md
 │
 ├── 01_Government_AI_Report/
